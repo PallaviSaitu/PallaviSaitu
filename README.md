@@ -1,4 +1,4 @@
-# Hello, GitHub! 👋
+# Hello,👋
 
 I'm Pallavi, an AI & Data Product professional passionate about building intelligent, human-centered solutions that help organizations make better decisions.
 
