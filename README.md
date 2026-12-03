@@ -1,25 +1,70 @@
-# 👋 Hi, I'm Pallavi
+# Hello, GitHub! 👋
 
-I'm a people analytics practitioner and educator who turns workforce data into clear, actionable insight. My work sits at the intersection of analytics, storytelling, and building AI conversational expereinces through products for people operations.
+I'm Pallavi, an AI & Data Product professional passionate about building intelligent, human-centered solutions that help organizations make better decisions.
 
-📊 I build dashboards and data tools that speak plainly
-📚 I design and deploy products for business leaders that help them make strategic decision making
-🧠 I'm exploring how AI can augment not replace human judgment at work and helping shape positive experiences for businesses
+**AI Product Strategy | Enterprise Data Platforms | Decision Intelligence | People Analytics**
 
----
-### 🔬 Interests
-- People analytics in talent acquisition
-- Workforce data storytelling & dashboard design
-- Ethical, human-centered AI in HR
-- Helping serve my community better through social services 
+## 🌎 About Me
 
----
+- 📍 Based in the San Francisco Bay Area, California.
+- 💼 Working at the intersection of fintech, enterprise data strategy, analytics, and AI-enabled business solutions.
+- 🤖 Interested in agentic AI, LLM applications, AI governance, and human-AI interaction.
+- 🧠 Curious about human behavior, emerging technologies, and the future of intelligent decision-making.
+- 🚀 Passionate about products that simplify complexity and empower people.
+- 🌱 A lifelong learner who enjoys experimenting, building, and turning ideas into practical solutions.
 
-### 📂 Portfolio Highlights
-🔗 [Data Science Portfolio](https://github.com/PallaviSaitu/data-science-portfolio)
-🎓 People Analytics Learning Series *(coming soon)*
+## 🎯 My Goal
 
----
+I use GitHub as my personal innovation and learning lab — a space to experiment with emerging technologies, build AI-enabled products, document my learning, and share practical solutions to real-world business challenges.
 
-📫 Connect with me:
-[LinkedIn](https://www.linkedin.com/in/pallavi-saitu/) · [Tableau Public](https://public.tableau.com/app/profile/pallavi3100/vizzes)
+My broader goal is to bridge the gap between technological innovation, business strategy, and human needs.
+
+## 🔬 Areas of Focus
+
+- **AI Product Development:** Intelligent applications, conversational experiences, and AI-enabled workflows.
+- **Enterprise Data Strategy:** Data platforms, architecture evaluation, integration, quality, and governance.
+- **Decision Intelligence:** Transforming complex data into meaningful business decisions.
+- **People Analytics:** Workforce intelligence, talent analytics, and strategic workforce planning.
+- **Responsible AI:** Human-centered design, AI governance, evaluation, and responsible adoption.
+
+## 🛠️ My Toolkit
+
+| Domain | Tools & Capabilities |
+|---|---|
+| Data & Analytics | Python, SQL, Pandas, NumPy |
+| Data Platforms | Databricks, Snowflake |
+| Visualization | Tableau, Matplotlib, Seaborn |
+| AI & Prototyping | Claude, Google AI Studio, LLM-based applications |
+| Product Management | Product discovery, roadmapping, experimentation, POCs |
+| Strategy & Execution | Business transformation, stakeholder management, cross-functional delivery |
+
+## 📂 Portfolio & Experiments
+
+- [Data Science & Analytics Portfolio](https://github.com/PallaviSaitu/data-science-portfolio)
+- [Tableau Visualization Portfolio](https://public.tableau.com/app/profile/pallavi3100/vizzes)
+
+My portfolio is continuously evolving as I explore new technologies, develop product prototypes, and apply my learning to real-world problems.
+
+## 📚 Currently Learning
+
+- AI product development and strategy
+- Agentic AI and multi-agent systems
+- LLM evaluation and responsible AI governance
+- Enterprise AI adoption and transformation
+- Human-AI collaboration
+- AI-enabled decision intelligence
+
+## 🤝 Community & Leadership
+
+I believe learning becomes more meaningful when shared with others.
+
+- **Marketing Lead** — Bay Area People Analytics
+- **Lunch & Learn Project Lead** — PMI San Francisco Bay Area Chapter
+
+I'm passionate about knowledge sharing, building professional communities, and creating opportunities for collective growth.
+
+## 💡 My Product Philosophy
+
+Technology should simplify complexity, not introduce more of it.
+
+I believe the most impactful products are built at the intersection of human needs, technological capabilities
